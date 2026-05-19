@@ -33,7 +33,7 @@ Each note is a scanned PDF file that covers the key concepts discussed in the re
 ## Topics Covered
 
 ## Season 1
-- Episode 1: Introduction to Node.js
+- [Episode 1: Introduction to Node.js](./Season-01/Episode-01/README.md)
 - Episode 2: JS on Server
 - Episode 3: Lets write code
 - Episode 4: module.export & require
